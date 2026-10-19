@@ -1,0 +1,144 @@
+\documentclass[12pt]{article}
+
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+\usepackage{natbib}
+\usepackage{url}
+
+\usepackage{listings}
+\usepackage{xcolor}
+
+\lstset{
+	basicstyle=\ttfamily\small\color{green!60!black},
+	frame=single,
+	backgroundcolor=\color{gray!5},
+	breaklines=true,
+	columns=fullflexible,
+	showstringspaces=false
+}
+
+\begin{document}
+
+	\begin{titlepage}
+		\centering
+		\vspace*{\fill}
+		{\huge\bfseries Programming Languages\\Research Questions \par}
+		\vspace{1.5cm}
+		\vspace{1.5cm}
+		{\large \today \par}
+		\vspace*{\fill}
+	\end{titlepage}
+
+	\clearpage
+	\tableofcontents
+	\clearpage
+
+	\section*{Question 1}
+	\addcontentsline{toc}{section}{Question 1}
+	\textbf{Explain what an esoteric programming language (or esolang) is.}
+
+	\begin{flushleft}
+		Esoteric programming languages are usually uncommon and abstract languages that are challenged on what is considered normal and often push boundaries of complexity to achieve the the famed most complex category.
+		\citep{temkin2017language}.
+		The various languages are often conceptual and experimental and often try out new unseen features. Many creators are hobbyists within the esoteric scene.
+		\citep{temkin2017language}.
+	\end{flushleft}
+
+	\clearpage
+	\section*{Question 2}
+	\addcontentsline{toc}{section}{Question 2}
+	\textbf{Suggest four useful contributions that esoteric programming languages can make.}
+
+	\begin{flushleft}
+		1. Esoteric languages can contribute towards the development and understanding of future technologies , an example of this is IBM and Microsoft contributing and developing a programming language for quantum computers that are still highly experimental \citep{temkin2017language}.
+
+		2. It allows students to learn through play , using esoteric languages allows people to transfer their understanding of concepts into mainstream programming languages \citep{singer2025esoteric}.
+
+		3. Esoteric languages create a sense of community through the hobbyists, as languages are social dialects some languages allows the user to foster a keen sense of community , sometimes even fictional dialects from obscure literature may be included leading to a niche but strong community \citep{singer2025esoteric}.
+
+		4. These languages can offer historical insight on what possibly could have happened in the past during early days of development in terms of difficulty, for example the compile time for a program may have taken an entire night while now some programs can be compiled in seconds due to the advancement in technology. The Malbolge language was designed to be as difficult as possible to run possibly allowing programmers some insight into yesteryears issues with programming \citep{singer2025esoteric}.
+
+	\end{flushleft}
+
+	\clearpage
+	\section*{Question 3}
+	\addcontentsline{toc}{section}{Question 3}
+	\textbf{Describe two esoteric programming languages.}
+
+	\begin{flushleft}
+		1.	Malbolge was designed by Ben Olmstead in 1998 with its primary goal of being extremely difficult to program. The language employs a ternary virtual machine, self modifying code through instruction replacement, and severe restrictions on valid program characters \citep{sakai2010malbolge}. The syntax of Malbolge consists of a small set of instructions encoded as printable ASCII characters \citep{sakai2010malbolge}.
+
+		Code snippet 1 in Malbolge that prints Hello World!
+
+		\begin{lstlisting}[xleftmargin=0pt]
+			(=<`#9]~6ZY32Vx/4Rs+0No-&Jk)?"Fh}|Bcy{C~P'9@6XW]LrE3H!Z$>v8`{+7=1q%0
+			\end{lstlisting}
+
+			2.	LOLCODE is an esoteric programming language created by Adam Lindsay in 2007. The language is intentionally designed to resemble internet slang associated with LOLcats which was popular at the time, prioritising humour and readability over formal structure \citep{progopediaLOLCODE}. The syntax of LOLCODE replaces conventional programming keywords with previously common colloquial phrases , while it resembles those of imperative programming languages \citep{lokaliseLOLCODE}.
+
+			Code snippet 2 in LOLCODE that prints Hello Programming Languages.
+
+			\begin{lstlisting}
+				HAI 1.2
+				VISIBLE "Hello Programming Languages."
+				KTHXBYE
+			\end{lstlisting}
+		\end{flushleft}
+
+		\clearpage
+		\section*{Question 4}
+		\addcontentsline{toc}{section}{Question 4}
+		\textbf{Explain SALT and its applications.}
+		\begin{flushleft}
+			The Structured Assertion Language for Temporal Logic (SALT) was developed by Andreas Bauer and Jonathan Streit as part of research into formal specification and verification at the interface between programming languages and temporal logic \citep{bauer2006salt}. Unlike general programming languages, SALT is based on temporal logic formalisms and contains support for regular expressions to make temporal specifications more readable and manageable for engineers in industrial verification environments \citep{bauer2006salt}.
+
+			SALT’s semantics is defined via a translation to temporal logic such as
+			Linear Temporal Logic (LTL) which allows automatically verifiable assertions about system behaviour over time. This
+			provides a key advantage that enables it to use precise specification of safety and
+			liveness properties that can be checked formally using tools like model
+			checkers, reducing reliance on testing alone and increasing confidence that
+			a system meets its temporal requirements \citep{streit2006saltmanual}.
+
+			Two real-world programming domains that would benefit from SALT’s use are
+			safety-critical systems, such as air traffic control software or railway signalling,
+			where temporal correctness is essential such as industrial controllers and communication protocols, where deadlines and
+			timing constraints must be formally verified and contained.
+		\end{flushleft}
+
+		\clearpage
+		\section*{Question 5}
+		\addcontentsline{toc}{section}{Question 5}
+		\textbf{Explain vibe coding and its advantages and drawbacks.}
+
+		\begin{flushleft}
+			Vibe coding is the use of high level LLM's to produce end-to-end products that are fully fledged, without the need to type code manually as a programmer. This processes is done by typing natural language where the LLM interprets the prompt and converts it into code \citep{ray2025vibecoding}.
+			\begin{center}
+
+				Advantages
+			\end{center}
+			1. Vibe coding significantly reduces the time it takes to develop software grade applications. For example the time taken to produce a working prototype can be reduced by providing a workflow to the LLM which can generate a working proof of concept within hours instead of days of work , allowing UI/UX designers to envision the workflow sooner ironing any bugs and illogical workflows \citep{ray2025vibecoding}.
+
+			2. Traditional barriers between coders needing to spend hours debugging and understanding code made by another person can be done through vibe coding. The output of the previous prompts can provide some clarity of design choices , previous errors and insight on what a program was supposed to do \citep{ray2025vibecoding}.
+
+			\begin{center}
+
+				Disadvantages
+			\end{center}
+
+			1. It may reduce a programmer’s understanding of the resulting code,
+			leading to technical and maintainability issues in the overall project as sometimes the code generated will not function as intended and will cause critical systems to fail.
+			\citep{ray2025vibecoding}.
+
+			2. AIs reliance on intuition and rapid iteration can increase the risk of subtle errors and incorrect assumptions leading to incorrect code being generated which is particularly affected when reasoning or verification is neglected by the programmer assuming that the code is correct and working.
+			\citep{ray2025vibecoding}.
+
+		\end{flushleft}
+
+		\clearpage
+		\addcontentsline{toc}{section}{References}
+		\bibliographystyle{plainnat}
+		\bibliography{references}
+
+	\end{document}
